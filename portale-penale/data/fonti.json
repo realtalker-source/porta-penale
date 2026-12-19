@@ -1,0 +1,248 @@
+{
+  "sezioni": [
+    {
+      "id": "codice-penale",
+      "titolo": "Codice penale",
+      "descrizione": "R.D. 19 ottobre 1930, n. 1398 – testo vigente",
+      "voci": [
+        {
+          "nome": "Codice penale (testo vigente)",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398",
+          "fonte": "Normattiva"
+        },
+        {
+          "nome": "Disposizioni di coordinamento e transitorie del c.p. (R.D. 28 maggio 1931, n. 601)",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1931-05-28;601",
+          "fonte": "Normattiva"
+        }
+      ]
+    },
+    {
+      "id": "codice-procedura-penale",
+      "titolo": "Codice di procedura penale",
+      "descrizione": "D.P.R. 22 settembre 1988, n. 447 – testo vigente",
+      "voci": [
+        {
+          "nome": "Codice di procedura penale (testo vigente)",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447",
+          "fonte": "Normattiva"
+        }
+      ]
+    },
+    {
+      "id": "disposizioni-attuazione",
+      "titolo": "Disposizioni di attuazione",
+      "descrizione": "Norme di attuazione, coordinamento e transitorie del c.p.p.",
+      "voci": [
+        {
+          "nome": "Disp. att. c.p.p. (D.Lgs. 28 luglio 1989, n. 271)",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1989-07-28;271",
+          "fonte": "Normattiva"
+        }
+      ]
+    },
+    {
+      "id": "legislazione-complementare",
+      "titolo": "Legislazione complementare",
+      "descrizione": "Leggi penali speciali principali",
+      "voci": [
+        {
+          "nome": "Depenalizzazione e illecito amministrativo (L. 24 novembre 1981, n. 689)",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1981-11-24;689",
+          "fonte": "Normattiva"
+        },
+        {
+          "nome": "Processo penale minorile (D.P.R. 22 settembre 1988, n. 448)",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;448",
+          "fonte": "Normattiva"
+        },
+        {
+          "nome": "Testo unico stupefacenti (D.P.R. 9 ottobre 1990, n. 309)",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1990-10-09;309",
+          "fonte": "Normattiva"
+        },
+        {
+          "nome": "Testo unico immigrazione (D.Lgs. 25 luglio 1998, n. 286)",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286",
+          "fonte": "Normattiva"
+        },
+        {
+          "nome": "Reati tributari (D.Lgs. 10 marzo 2000, n. 74)",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2000-03-10;74",
+          "fonte": "Normattiva"
+        },
+        {
+          "nome": "Competenza penale del giudice di pace (D.Lgs. 28 agosto 2000, n. 274)",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2000-08-28;274",
+          "fonte": "Normattiva"
+        },
+        {
+          "nome": "Responsabilità degli enti (D.Lgs. 8 giugno 2001, n. 231)",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-06-08;231",
+          "fonte": "Normattiva"
+        },
+        {
+          "nome": "Testo unico spese di giustizia (D.P.R. 30 maggio 2002, n. 115)",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2002-05-30;115",
+          "fonte": "Normattiva"
+        },
+        {
+          "nome": "Codice antimafia (D.Lgs. 6 settembre 2011, n. 159)",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2011-09-06;159",
+          "fonte": "Normattiva"
+        },
+        {
+          "nome": "Riforma Cartabia (D.Lgs. 10 ottobre 2022, n. 150)",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2022-10-10;150",
+          "fonte": "Normattiva"
+        }
+      ]
+    },
+    {
+      "id": "codici-militari",
+      "titolo": "Codici penali militari",
+      "descrizione": "Codice penale militare di pace e di guerra",
+      "voci": [
+        {
+          "nome": "Codici penali militari di pace e di guerra (R.D. 20 febbraio 1941, n. 303)",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1941-02-20;303",
+          "fonte": "Normattiva"
+        }
+      ]
+    },
+    {
+      "id": "esecuzione-penale",
+      "titolo": "Esecuzione penale",
+      "descrizione": "Ordinamento penitenziario e norme collegate",
+      "voci": [
+        {
+          "nome": "Ordinamento penitenziario (L. 26 luglio 1975, n. 354)",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1975-07-26;354",
+          "fonte": "Normattiva"
+        },
+        {
+          "nome": "Regolamento penitenziario (D.P.R. 30 giugno 2000, n. 230)",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2000-06-30;230",
+          "fonte": "Normattiva"
+        },
+        {
+          "nome": "Esecuzione pene per i minorenni (D.Lgs. 2 ottobre 2018, n. 121)",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2018-10-02;121",
+          "fonte": "Normattiva"
+        }
+      ]
+    },
+    {
+      "id": "giurisprudenza-servizi",
+      "titolo": "Giurisprudenza e servizi",
+      "descrizione": "Corti, servizi telematici, Gazzetta Ufficiale, albo",
+      "sottosezioni": [
+        {
+          "titolo": "Corte di cassazione",
+          "voci": [
+            {
+              "nome": "Sito della Corte di cassazione",
+              "url": "https://www.cortedicassazione.it",
+              "fonte": "cortedicassazione.it"
+            },
+            {
+              "nome": "SentenzeWeb – ricerca gratuita sentenze",
+              "url": "https://www.italgiure.giustizia.it/sncass/",
+              "fonte": "Italgiure"
+            }
+          ]
+        },
+        {
+          "titolo": "Corte costituzionale",
+          "voci": [
+            {
+              "nome": "Sito della Corte costituzionale",
+              "url": "https://www.cortecostituzionale.it",
+              "fonte": "cortecostituzionale.it"
+            },
+            {
+              "nome": "Gazzetta Ufficiale – 1ª Serie speciale (Corte costituzionale)",
+              "url": "https://www.gazzettaufficiale.it",
+              "fonte": "Gazzetta Ufficiale"
+            }
+          ]
+        },
+        {
+          "titolo": "Servizi telematici",
+          "voci": [
+            {
+              "nome": "Portale dei servizi telematici (PST) – Ministero della Giustizia",
+              "url": "https://pst.giustizia.it",
+              "fonte": "giustizia.it"
+            },
+            {
+              "nome": "Ministero della Giustizia",
+              "url": "https://www.giustizia.it",
+              "fonte": "giustizia.it"
+            }
+          ]
+        },
+        {
+          "titolo": "Gazzetta Ufficiale",
+          "voci": [
+            {
+              "nome": "Gazzetta Ufficiale – Serie generale",
+              "url": "https://www.gazzettaufficiale.it",
+              "fonte": "Gazzetta Ufficiale"
+            },
+            {
+              "nome": "Normattiva – banca dati della legislazione vigente",
+              "url": "https://www.normattiva.it",
+              "fonte": "Normattiva"
+            }
+          ]
+        },
+        {
+          "titolo": "Albo degli avvocati",
+          "voci": [
+            {
+              "nome": "Albo nazionale degli avvocati – Consiglio Nazionale Forense",
+              "url": "https://www.consiglionazionaleforense.it",
+              "fonte": "CNF"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feed": [
+    {
+      "id": "gu-sg",
+      "nome": "Gazzetta Ufficiale – Serie generale",
+      "url": "https://www.gazzettaufficiale.it/rss/SG",
+      "filtroPenale": true
+    },
+    {
+      "id": "gu-s1",
+      "nome": "Gazzetta Ufficiale – 1ª Serie speciale (Corte costituzionale)",
+      "url": "https://www.gazzettaufficiale.it/rss/S1",
+      "filtroPenale": false
+    }
+  ],
+  "paroleChiavePenali": [
+    "penale",
+    "procedura penale",
+    "reato",
+    "reati",
+    "pena",
+    "pene",
+    "penitenziari",
+    "detenut",
+    "carcer",
+    "esecuzione penale",
+    "giustizia",
+    "magistrat",
+    "antimafia",
+    "stupefacenti",
+    "militare",
+    "processo",
+    "giudiziari",
+    "sanzion",
+    "depenalizz"
+  ]
+}
