@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portale di legislazione penale italiana</title>
+  <meta name="description" content="Codice penale, codice di procedura penale, legislazione complementare, giurisprudenza e servizi: link alle fonti ufficiali sempre aggiornate.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%E2%9A%96%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="testata">
+    <div class="contenitore">
+      <h1>Legislazione penale italiana</h1>
+      <p class="sottotitolo">Testi vigenti dalle fonti ufficiali e novità dalla Gazzetta Ufficiale, aggiornate ogni giorno.</p>
+      <label class="ricerca">
+        <span class="sr-only">Cerca</span>
+        <input id="cerca" type="search" placeholder="Cerca una norma, un codice, un servizio…" autocomplete="off">
+      </label>
+    </div>
+  </header>
+
+  <nav class="indice" aria-label="Sezioni">
+    <div class="contenitore" id="indice"></div>
+  </nav>
+
+  <main class="contenitore">
+
+    <div id="sezioni"></div>
+
+    <section id="novita" class="sezione">
+      <div class="intestazione-sezione">
+        <h2>Novità</h2>
+        <label class="interruttore">
+          <input type="checkbox" id="solo-penale"> Serie generale: solo atti di interesse penale
+        </label>
+      </div>
+      <p class="stato" id="stato-aggiornamento">Caricamento…</p>
+      <div id="feed"></div>
+    </section>
+  </main>
+
+  <footer class="contenitore piede">
+    <p>I testi delle norme si aprono su <a href="https://www.normattiva.it">Normattiva</a> nella versione vigente, che è sempre quella aggiornata.
+    Questo sito raccoglie link alle fonti ufficiali e non ha valore legale.</p>
+  </footer>
+
+  <noscript><p class="contenitore">Per vedere le sezioni serve JavaScript attivo.</p></noscript>
+  <script src="assets/app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "portale-penale",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Portale di legislazione penale italiana, aggiornato automaticamente",
+  "scripts": {
+    "aggiorna": "node scripts/aggiorna.mjs",
+    "verifica-fonti": "node scripts/aggiorna.mjs --verifica",
+    "test": "node scripts/test.mjs",
+    "anteprima": "npx --yes serve ."
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.5.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
