@@ -11,41 +11,15 @@
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-  <header class="testata">
-    <p class="occhiello">Fonti ufficiali · testi vigenti</p>
-    <h1>Legislazione penale</h1>
-  </header>
-
-  <div class="barra-ricerca">
-    <label class="ricerca">
-      <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
-      <span class="sr-only">Cerca</span>
-      <input id="cerca" type="search" placeholder="Cerca una norma o un servizio" autocomplete="off" enterkeyhint="search">
-    </label>
+  <div id="app" class="pagina">
+    <p class="vuoto">Caricamento…</p>
   </div>
 
-  <main>
-    <div id="sezioni"></div>
-    <p id="nessun-risultato" class="vuoto" hidden>Nessun risultato. Prova con un'altra parola.</p>
-
-    <section class="blocco novita" id="novita">
-      <div class="novita-testa">
-        <h2>Novità in Gazzetta</h2>
-        <span class="stato" id="stato-aggiornamento">Caricamento…</span>
-      </div>
-      <div class="filtri" role="group" aria-label="Filtro novità">
-        <button type="button" class="filtro attivo" data-filtro="tutte">Tutte</button>
-        <button type="button" class="filtro" data-filtro="penale">Solo penale</button>
-      </div>
-      <div id="feed"></div>
-    </section>
-  </main>
-
   <footer class="piede">
-    <p>I testi si aprono su Normattiva nella versione vigente, sempre aggiornata. Il sito raccoglie link alle fonti ufficiali e non ha valore legale.</p>
+    <p>I testi si aprono su Normattiva nella versione vigente, sempre aggiornata.<br>Il sito raccoglie link alle fonti ufficiali e non ha valore legale.</p>
   </footer>
 
-  <noscript><p class="vuoto">Per vedere le sezioni serve JavaScript attivo.</p></noscript>
+  <noscript><p class="vuoto">Per usare il sito serve JavaScript attivo.</p></noscript>
   <script src="assets/app.js" type="module"></script>
 </body>
 </html>
