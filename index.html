@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121210" media="(prefers-color-scheme: dark)">
+  <title>Legislazione penale italiana</title>
+  <meta name="description" content="Codice penale, procedura penale, leggi speciali, giurisprudenza e servizi: le fonti ufficiali sempre aggiornate.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%E2%9A%96%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="testata">
+    <p class="occhiello">Fonti ufficiali · testi vigenti</p>
+    <h1>Legislazione penale</h1>
+  </header>
+
+  <div class="barra-ricerca">
+    <label class="ricerca">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <span class="sr-only">Cerca</span>
+      <input id="cerca" type="search" placeholder="Cerca una norma o un servizio" autocomplete="off" enterkeyhint="search">
+    </label>
+  </div>
+
+  <main>
+    <div id="sezioni"></div>
+    <p id="nessun-risultato" class="vuoto" hidden>Nessun risultato. Prova con un'altra parola.</p>
+
+    <section class="blocco novita" id="novita">
+      <div class="novita-testa">
+        <h2>Novità in Gazzetta</h2>
+        <span class="stato" id="stato-aggiornamento">Caricamento…</span>
+      </div>
+      <div class="filtri" role="group" aria-label="Filtro novità">
+        <button type="button" class="filtro attivo" data-filtro="tutte">Tutte</button>
+        <button type="button" class="filtro" data-filtro="penale">Solo penale</button>
+      </div>
+      <div id="feed"></div>
+    </section>
+  </main>
+
+  <footer class="piede">
+    <p>I testi si aprono su Normattiva nella versione vigente, sempre aggiornata. Il sito raccoglie link alle fonti ufficiali e non ha valore legale.</p>
+  </footer>
+
+  <noscript><p class="vuoto">Per vedere le sezioni serve JavaScript attivo.</p></noscript>
+  <script src="assets/app.js" type="module"></script>
+</body>
+</html>
