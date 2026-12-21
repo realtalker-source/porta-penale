@@ -1,164 +1,164 @@
 {
-  "aggiornatoIl": "2026-12-21T12:58:36.577Z",
+  "aggiornatoIl": "2026-12-21T23:34:48.618Z",
   "feed": {
     "gu-sg": {
       "nome": "Gazzetta Ufficiale – Serie generale",
       "url": "https://www.gazzettaufficiale.it/rss/SG",
       "filtroPenale": true,
       "ok": true,
-      "controllatoIl": "2026-12-21T12:58:36.577Z",
+      "controllatoIl": "2026-12-21T23:34:48.618Z",
       "voci": [
         {
-          "titolo": "MINISTERO DELLA SALUTE - DECRETO 9 dicembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06570/SG",
-          "data": "Sat, 19 Dec 2026 11:01:35 GMT",
+          "titolo": "LEGGE 18 dicembre 2026, n.234",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00252/SG",
+          "data": "Mon, 21 Dec 2026 19:04:35 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 4 dicembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06599/SG",
-          "data": "Sat, 19 Dec 2026 11:01:40 GMT",
+          "titolo": "LEGGE 21 dicembre 2026, n.235",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00253/SG",
+          "data": "Mon, 21 Dec 2026 19:04:36 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 7 dicembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06600/SG",
-          "data": "Sat, 19 Dec 2026 11:01:40 GMT",
+          "titolo": "MINISTERO DELL'AMBIENTE E DELLA SICUREZZA ENERGETICA - DECRETO 10 dicembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06607/SG",
+          "data": "Mon, 21 Dec 2026 19:04:31 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 11 dicembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06601/SG",
-          "data": "Sat, 19 Dec 2026 11:01:40 GMT",
+          "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 15 dicembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06618/SG",
+          "data": "Mon, 21 Dec 2026 19:04:32 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06467/SG",
-          "data": "Sat, 19 Dec 2026 11:01:34 GMT",
+          "titolo": "PRESIDENZA DEL CONSIGLIO DEI MINISTRI - COMMISSARIO STRAORDINARIO DEL GOVERNO PER LA REALIZZAZIONE DEL NUOVO POLICLINICO UMBERTO I DI ROMA - DECRETO 9 dicembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06636/SG",
+          "data": "Mon, 21 Dec 2026 19:04:33 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06468/SG",
-          "data": "Sat, 19 Dec 2026 11:01:35 GMT",
+          "titolo": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 18 dicembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06671/SG",
+          "data": "Mon, 21 Dec 2026 19:04:34 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06469/SG",
-          "data": "Sat, 19 Dec 2026 11:01:35 GMT",
+          "titolo": "COMMISSIONE NAZIONALE PER LE SOCIETA' E LA BORSA - DELIBERA 9 dicembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06619/SG",
+          "data": "Mon, 21 Dec 2026 19:04:32 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06571/SG",
-          "data": "Sat, 19 Dec 2026 11:01:36 GMT",
+          "titolo": "ISTITUTO PER LA VIGILANZA SULLE ASSICURAZIONI - PROVVEDIMENTO 11 dicembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06620/SG",
+          "data": "Mon, 21 Dec 2026 19:04:32 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06572/SG",
-          "data": "Sat, 19 Dec 2026 11:01:36 GMT",
+          "titolo": "TESTO COORDINATO DEL DECRETO-LEGGE 22 ottobre 2026, n.190",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06659/SG",
+          "data": "Mon, 21 Dec 2026 19:04:33 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06573/SG",
-          "data": "Sat, 19 Dec 2026 11:01:37 GMT",
-          "descrizione": "",
-          "penale": false
-        },
-        {
-          "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06574/SG",
-          "data": "Sat, 19 Dec 2026 11:01:37 GMT",
+          "titolo": "TESTO COORDINATO DEL DECRETO-LEGGE 23 ottobre 2026, n.193",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06693/SG",
+          "data": "Mon, 21 Dec 2026 19:04:34 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06575/SG",
-          "data": "Sat, 19 Dec 2026 11:01:37 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06470/SG",
+          "data": "Mon, 21 Dec 2026 19:04:29 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06576/SG",
-          "data": "Sat, 19 Dec 2026 11:01:38 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06471/SG",
+          "data": "Mon, 21 Dec 2026 19:04:30 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06577/SG",
-          "data": "Sat, 19 Dec 2026 11:01:38 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06472/SG",
+          "data": "Mon, 21 Dec 2026 19:04:30 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06578/SG",
-          "data": "Sat, 19 Dec 2026 11:01:38 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06580/SG",
+          "data": "Mon, 21 Dec 2026 19:04:30 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06635/SG",
-          "data": "Sat, 19 Dec 2026 11:01:42 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06581/SG",
+          "data": "Mon, 21 Dec 2026 19:04:30 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "AUTORITA' DI BACINO DISTRETTUALE DELLE ALPI ORIENTALI - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06604/SG",
-          "data": "Sat, 19 Dec 2026 11:01:41 GMT",
+          "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06582/SG",
+          "data": "Mon, 21 Dec 2026 19:04:30 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "CAMERA DI COMMERCIO, INDUSTRIA, ARTIGIANATO E AGRICOLTURA DI CUNEO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06605/SG",
-          "data": "Sat, 19 Dec 2026 11:01:42 GMT",
+          "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06594/SG",
+          "data": "Mon, 21 Dec 2026 19:04:31 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "CAMERA DI COMMERCIO, INDUSTRIA, ARTIGIANATO E AGRICOLTURA DI CUNEO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06606/SG",
-          "data": "Sat, 19 Dec 2026 11:01:42 GMT",
+          "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06608/SG",
+          "data": "Mon, 21 Dec 2026 19:04:31 GMT",
+          "descrizione": "",
+          "penale": false
+        },
+        {
+          "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06609/SG",
+          "data": "Mon, 21 Dec 2026 19:04:31 GMT",
+          "descrizione": "",
+          "penale": false
+        },
+        {
+          "titolo": "ISTITUTO NAZIONALE PER L'ASSICURAZIONE CONTRO GLI INFORTUNI SUL LAVORO - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06660/SG",
+          "data": "Mon, 21 Dec 2026 19:04:33 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06579/SG",
-          "data": "Sat, 19 Dec 2026 11:01:39 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06610/SG",
+          "data": "Mon, 21 Dec 2026 19:04:32 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06602/SG",
-          "data": "Sat, 19 Dec 2026 11:01:41 GMT",
-          "descrizione": "",
-          "penale": false
-        },
-        {
-          "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06603/SG",
-          "data": "Sat, 19 Dec 2026 11:01:41 GMT",
+          "titolo": "MINISTERO DELLA DIFESA - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06583/SG",
+          "data": "Mon, 21 Dec 2026 19:04:31 GMT",
           "descrizione": "",
           "penale": false
         }
@@ -169,7 +169,7 @@
       "url": "https://www.gazzettaufficiale.it/rss/S1",
       "filtroPenale": false,
       "ok": true,
-      "controllatoIl": "2026-12-21T12:58:36.577Z",
+      "controllatoIl": "2026-12-21T23:34:48.618Z",
       "voci": [
         {
           "titolo": "n. 212 SENTENZA 19 ottobre - 10 dicembre 2026",
