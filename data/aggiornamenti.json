@@ -1,241 +1,157 @@
 {
-  "aggiornatoIl": "2026-12-23T12:18:56.848Z",
+  "aggiornatoIl": "2026-12-23T21:56:08.876Z",
   "feed": {
     "gu-sg": {
       "nome": "Gazzetta Ufficiale – Serie generale",
       "url": "https://www.gazzettaufficiale.it/rss/SG",
       "filtroPenale": true,
       "ok": true,
-      "controllatoIl": "2026-12-23T12:18:56.848Z",
+      "controllatoIl": "2026-12-23T21:56:08.876Z",
       "voci": [
         {
-          "titolo": "MINISTERO DELL'AMBIENTE E DELLA SICUREZZA ENERGETICA - DECRETO 11 dicembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06640/SG",
-          "data": "Tue, 22 Dec 2026 18:38:02 GMT",
+          "titolo": "CAMERA DEI DEPUTATI - CONVOCAZIONE",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06736/SG",
+          "data": "Wed, 23 Dec 2026 18:46:02 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "MINISTERO DELL'AMBIENTE E DELLA SICUREZZA ENERGETICA - DECRETO 14 dicembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06639/SG",
-          "data": "Tue, 22 Dec 2026 18:38:02 GMT",
+          "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - DECRETO 28 ottobre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06654/SG",
+          "data": "Wed, 23 Dec 2026 18:45:59 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 17 dicembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06661/SG",
-          "data": "Tue, 22 Dec 2026 18:38:03 GMT",
+          "titolo": "MINISTERO DELL'AMBIENTE E DELLA SICUREZZA ENERGETICA - DECRETO 3 dicembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06644/SG",
+          "data": "Wed, 23 Dec 2026 18:45:58 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "MINISTERO DELL'INTERNO - DECRETO 11 novembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06652/SG",
-          "data": "Tue, 22 Dec 2026 18:38:03 GMT",
+          "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 24 novembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06653/SG",
+          "data": "Wed, 23 Dec 2026 18:45:59 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 4 novembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06584/SG",
-          "data": "Tue, 22 Dec 2026 18:37:57 GMT",
-          "descrizione": "",
-          "penale": false
-        },
-        {
-          "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 13 novembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06585/SG",
-          "data": "Tue, 22 Dec 2026 18:37:58 GMT",
-          "descrizione": "",
-          "penale": false
-        },
-        {
-          "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 14 dicembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06637/SG",
-          "data": "Tue, 22 Dec 2026 18:38:01 GMT",
-          "descrizione": "",
-          "penale": false
-        },
-        {
-          "titolo": "MINISTERO DELLE INFRASTRUTTURE E DEI TRASPORTI - DECRETO 28 ottobre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06638/SG",
-          "data": "Tue, 22 Dec 2026 18:38:01 GMT",
-          "descrizione": "",
-          "penale": false
-        },
-        {
-          "titolo": "PRESIDENZA DEL CONSIGLIO DEI MINISTRI - COMMISSARIO STRAORDINARIO DI GOVERNO PER IL GIUBILEO DELLA CHIESA CATTOLICA 2025 - ORDINANZA 17 dicembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06662/SG",
-          "data": "Tue, 22 Dec 2026 18:38:03 GMT",
-          "descrizione": "",
-          "penale": false
-        },
-        {
-          "titolo": "PRESIDENZA DEL CONSIGLIO DEI MINISTRI - COMMISSARIO STRAORDINARIO DI GOVERNO PER IL GIUBILEO DELLA CHIESA CATTOLICA 2025 - ORDINANZA 17 dicembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06663/SG",
-          "data": "Tue, 22 Dec 2026 18:38:04 GMT",
+          "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 11 dicembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06643/SG",
+          "data": "Wed, 23 Dec 2026 18:45:57 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06473/SG",
-          "data": "Tue, 22 Dec 2026 18:37:57 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06476/SG",
+          "data": "Wed, 23 Dec 2026 18:45:54 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06474/SG",
-          "data": "Tue, 22 Dec 2026 18:37:57 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06477/SG",
+          "data": "Wed, 23 Dec 2026 18:45:55 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06475/SG",
-          "data": "Tue, 22 Dec 2026 18:37:57 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06478/SG",
+          "data": "Wed, 23 Dec 2026 18:45:55 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06611/SG",
-          "data": "Tue, 22 Dec 2026 18:38:00 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06479/SG",
+          "data": "Wed, 23 Dec 2026 18:45:55 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06612/SG",
-          "data": "Tue, 22 Dec 2026 18:38:00 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06621/SG",
+          "data": "Wed, 23 Dec 2026 18:45:56 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06613/SG",
-          "data": "Tue, 22 Dec 2026 18:38:00 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06622/SG",
+          "data": "Wed, 23 Dec 2026 18:45:56 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06614/SG",
-          "data": "Tue, 22 Dec 2026 18:38:00 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06623/SG",
+          "data": "Wed, 23 Dec 2026 18:45:57 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06615/SG",
-          "data": "Tue, 22 Dec 2026 18:38:00 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06624/SG",
+          "data": "Wed, 23 Dec 2026 18:45:57 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06616/SG",
-          "data": "Tue, 22 Dec 2026 18:38:01 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06625/SG",
+          "data": "Wed, 23 Dec 2026 18:45:57 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06617/SG",
-          "data": "Tue, 22 Dec 2026 18:38:01 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06710/SG",
+          "data": "Wed, 23 Dec 2026 18:46:01 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "CONSIGLIO NAZIONALE DEL NOTARIATO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06672/SG",
-          "data": "Tue, 22 Dec 2026 18:38:04 GMT",
+          "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06735/SG",
+          "data": "Wed, 23 Dec 2026 18:46:01 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "CORTE SUPREMA DI CASSAZIONE - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06711/SG",
-          "data": "Tue, 22 Dec 2026 18:38:04 GMT",
-          "descrizione": "",
-          "penale": false
-        },
-        {
-          "titolo": "ENTE NAZIONALE PER L'AVIAZIONE CIVILE - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06642/SG",
-          "data": "Tue, 22 Dec 2026 18:38:02 GMT",
+          "titolo": "COMMISSIONE DI GARANZIA DEGLI STATUTI E PER LA TRASPARENZA E IL CONTROLLO DEI RENDICONTI DEI PARTITI POLITICI - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06658/SG",
+          "data": "Wed, 23 Dec 2026 18:46:01 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "MINISTERO DELL'AMBIENTE E DELLA SICUREZZA ENERGETICA - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06641/SG",
-          "data": "Tue, 22 Dec 2026 18:38:02 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06645/SG",
+          "data": "Wed, 23 Dec 2026 18:45:58 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "MINISTERO DELL'INTERNO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06586/SG",
-          "data": "Tue, 22 Dec 2026 18:37:58 GMT",
+          "titolo": "MINISTERO DELL'AMBIENTE E DELLA SICUREZZA ENERGETICA - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06657/SG",
+          "data": "Wed, 23 Dec 2026 18:46:00 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "MINISTERO DELL'INTERNO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06587/SG",
-          "data": "Tue, 22 Dec 2026 18:37:58 GMT",
+          "titolo": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06655/SG",
+          "data": "Wed, 23 Dec 2026 18:46:00 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "MINISTERO DELL'INTERNO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06588/SG",
-          "data": "Tue, 22 Dec 2026 18:37:59 GMT",
-          "descrizione": "",
-          "penale": false
-        },
-        {
-          "titolo": "MINISTERO DELL'INTERNO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06589/SG",
-          "data": "Tue, 22 Dec 2026 18:37:59 GMT",
-          "descrizione": "",
-          "penale": false
-        },
-        {
-          "titolo": "MINISTERO DELL'INTERNO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06590/SG",
-          "data": "Tue, 22 Dec 2026 18:37:59 GMT",
-          "descrizione": "",
-          "penale": false
-        },
-        {
-          "titolo": "MINISTERO DELL'INTERNO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06591/SG",
-          "data": "Tue, 22 Dec 2026 18:37:59 GMT",
-          "descrizione": "",
-          "penale": false
-        },
-        {
-          "titolo": "MINISTERO DELL'INTERNO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06592/SG",
-          "data": "Tue, 22 Dec 2026 18:37:59 GMT",
-          "descrizione": "",
-          "penale": false
-        },
-        {
-          "titolo": "MINISTERO DELL'INTERNO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06593/SG",
-          "data": "Tue, 22 Dec 2026 18:37:59 GMT",
-          "descrizione": "",
-          "penale": false
-        },
-        {
-          "titolo": "AGENZIA DELLE ENTRATE - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06596/SG",
-          "data": "Tue, 22 Dec 2026 18:38:00 GMT",
+          "titolo": "PRESIDENZA DEL CONSIGLIO DEI MINISTRI - DIPARTIMENTO DELLE POLITICHE CONTRO LA DROGA E LE ALTRE DIPENDENZE - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06656/SG",
+          "data": "Wed, 23 Dec 2026 18:46:00 GMT",
           "descrizione": "",
           "penale": false
         }
@@ -246,89 +162,103 @@
       "url": "https://www.gazzettaufficiale.it/rss/S1",
       "filtroPenale": false,
       "ok": true,
-      "controllatoIl": "2026-12-23T12:18:56.848Z",
+      "controllatoIl": "2026-12-23T21:56:08.876Z",
       "voci": [
         {
-          "titolo": "n. 212 SENTENZA 19 ottobre - 10 dicembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/16/T-260212/S1",
-          "data": "Wed, 09 Dec 2026 23:00:00 GMT",
+          "titolo": "n. 218 SENTENZA 4 novembre - 17 dicembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/T-260218/S1",
+          "data": "Wed, 16 Dec 2026 23:00:00 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "n. 213 SENTENZA 3 novembre - 10 dicembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/16/T-260213/S1",
-          "data": "Wed, 09 Dec 2026 23:00:00 GMT",
+          "titolo": "n. 219 ORDINANZA 19 ottobre - 17 dicembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/T-260219/S1",
+          "data": "Wed, 16 Dec 2026 23:00:00 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "n. 214 ORDINANZA 30 novembre - 11 dicembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/16/T-260214/S1",
-          "data": "Thu, 10 Dec 2026 23:00:00 GMT",
+          "titolo": "n. 220 ORDINANZA 3 novembre - 17 dicembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/T-260220/S1",
+          "data": "Wed, 16 Dec 2026 23:00:00 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "n. 215 SENTENZA 21 ottobre - 15 dicembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/16/T-260215/S1",
-          "data": "Mon, 14 Dec 2026 23:00:00 GMT",
+          "titolo": "n. 221 SENTENZA 3 novembre - 18 dicembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/T-260221/S1",
+          "data": "Thu, 17 Dec 2026 23:00:00 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "n. 216 SENTENZA 4 novembre - 15 dicembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/16/T-260216/S1",
-          "data": "Mon, 14 Dec 2026 23:00:00 GMT",
+          "titolo": "n. 222 SENTENZA 3 novembre - 18 dicembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/T-260222/S1",
+          "data": "Thu, 17 Dec 2026 23:00:00 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "n. 217 ORDINANZA 19 novembre - 15 dicembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/16/T-260217/S1",
-          "data": "Mon, 14 Dec 2026 23:00:00 GMT",
+          "titolo": "n. 223 ORDINANZA 15  - 22 dicembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/T-260223/S1",
+          "data": "Mon, 21 Dec 2026 23:00:00 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "n. 209 ORDINANZA (Atto di promovimento) 16 novembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/16/26C00250/S1",
-          "data": "Sun, 15 Nov 2026 23:00:00 GMT",
+          "titolo": "n. 224 ORDINANZA 15  - 22 dicembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/T-260224/S1",
+          "data": "Mon, 21 Dec 2026 23:00:00 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "n. 210 ORDINANZA (Atto di promovimento) 29 ottobre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/16/26C00251/S1",
-          "data": "Wed, 28 Oct 2026 23:00:00 GMT",
+          "titolo": "n. 215 ORDINANZA (Atto di promovimento) 26 ottobre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26C00258/S1",
+          "data": "Sun, 25 Oct 2026 23:00:00 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "n. 211 ORDINANZA (Atto di promovimento) 29 settembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/16/26C00252/S1",
+          "titolo": "n. 216 ORDINANZA (Atto di promovimento) 22 ottobre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26C00259/S1",
+          "data": "Wed, 21 Oct 2026 22:00:00 GMT",
+          "descrizione": "",
+          "penale": false
+        },
+        {
+          "titolo": "n. 217 ORDINANZA (Atto di promovimento) 29 settembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26C00260/S1",
           "data": "Mon, 28 Sep 2026 22:00:00 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "n. 212 ORDINANZA (Atto di promovimento) 8 ottobre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/16/26C00253/S1",
-          "data": "Wed, 07 Oct 2026 22:00:00 GMT",
+          "titolo": "n. 218 ORDINANZA (Atto di promovimento) 12 ottobre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26C00261/S1",
+          "data": "Sun, 11 Oct 2026 22:00:00 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "n. 213 ORDINANZA (Atto di promovimento) 11 settembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/16/26C00254/S1",
-          "data": "Thu, 10 Sep 2026 22:00:00 GMT",
+          "titolo": "n. 219 ORDINANZA (Atto di promovimento) 6 novembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26C00262/S1",
+          "data": "Thu, 05 Nov 2026 23:00:00 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "n. 214 ORDINANZA (Atto di promovimento) 6 ottobre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/16/26C00255/S1",
-          "data": "Mon, 05 Oct 2026 22:00:00 GMT",
+          "titolo": "n. 220 ORDINANZA (Atto di promovimento) 13 novembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26C00263/S1",
+          "data": "Thu, 12 Nov 2026 23:00:00 GMT",
+          "descrizione": "",
+          "penale": false
+        },
+        {
+          "titolo": "n. 240 ORDINANZA (Atto di promovimento) 21 dicembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26C00268/S1",
+          "data": "Sun, 20 Dec 2026 23:00:00 GMT",
           "descrizione": "",
           "penale": false
         }
