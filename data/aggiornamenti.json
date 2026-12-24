@@ -1,157 +1,150 @@
 {
-  "aggiornatoIl": "2026-12-24T12:27:46.480Z",
+  "aggiornatoIl": "2026-12-24T21:59:14.936Z",
   "feed": {
     "gu-sg": {
       "nome": "Gazzetta Ufficiale – Serie generale",
       "url": "https://www.gazzettaufficiale.it/rss/SG",
       "filtroPenale": true,
       "ok": true,
-      "controllatoIl": "2026-12-24T12:27:46.480Z",
+      "controllatoIl": "2026-12-24T21:59:14.936Z",
       "voci": [
         {
-          "titolo": "CAMERA DEI DEPUTATI - CONVOCAZIONE",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06736/SG",
-          "data": "Wed, 23 Dec 2026 18:46:02 GMT",
-          "descrizione": "",
-          "penale": false
-        },
-        {
-          "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - DECRETO 28 ottobre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06654/SG",
-          "data": "Wed, 23 Dec 2026 18:45:59 GMT",
-          "descrizione": "",
-          "penale": false
-        },
-        {
-          "titolo": "MINISTERO DELL'AMBIENTE E DELLA SICUREZZA ENERGETICA - DECRETO 3 dicembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06644/SG",
-          "data": "Wed, 23 Dec 2026 18:45:58 GMT",
+          "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - DECRETO 16 dicembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/24/26A06665/SG",
+          "data": "Thu, 24 Dec 2026 15:11:45 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 24 novembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06653/SG",
-          "data": "Wed, 23 Dec 2026 18:45:59 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/24/26A06664/SG",
+          "data": "Thu, 24 Dec 2026 15:11:45 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 11 dicembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06643/SG",
-          "data": "Wed, 23 Dec 2026 18:45:57 GMT",
+          "titolo": "MINISTERO DELLA SALUTE - DECRETO 22 dicembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/24/26A06753/SG",
+          "data": "Thu, 24 Dec 2026 15:11:49 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06476/SG",
-          "data": "Wed, 23 Dec 2026 18:45:54 GMT",
+          "titolo": "MINISTERO DELLE INFRASTRUTTURE E DEI TRASPORTI - DECRETO 8 ottobre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/24/26A06666/SG",
+          "data": "Thu, 24 Dec 2026 15:11:46 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06477/SG",
-          "data": "Wed, 23 Dec 2026 18:45:55 GMT",
+          "titolo": "MINISTERO DELLE INFRASTRUTTURE E DEI TRASPORTI - DECRETO 11 novembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/24/26A06667/SG",
+          "data": "Thu, 24 Dec 2026 15:11:47 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06478/SG",
-          "data": "Wed, 23 Dec 2026 18:45:55 GMT",
-          "descrizione": "",
-          "penale": false
-        },
-        {
-          "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06479/SG",
-          "data": "Wed, 23 Dec 2026 18:45:55 GMT",
+          "titolo": "PRESIDENZA DEL CONSIGLIO DEI MINISTRI DIPARTIMENTO DELLA PROTEZIONE CIVILE - DECRETO 17 dicembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/24/26A06673/SG",
+          "data": "Thu, 24 Dec 2026 15:11:47 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06621/SG",
-          "data": "Wed, 23 Dec 2026 18:45:56 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/24/26A06626/SG",
+          "data": "Thu, 24 Dec 2026 15:11:43 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06622/SG",
-          "data": "Wed, 23 Dec 2026 18:45:56 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/24/26A06627/SG",
+          "data": "Thu, 24 Dec 2026 15:11:43 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06623/SG",
-          "data": "Wed, 23 Dec 2026 18:45:57 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/24/26A06628/SG",
+          "data": "Thu, 24 Dec 2026 15:11:44 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06624/SG",
-          "data": "Wed, 23 Dec 2026 18:45:57 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/24/26A06629/SG",
+          "data": "Thu, 24 Dec 2026 15:11:44 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06625/SG",
-          "data": "Wed, 23 Dec 2026 18:45:57 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/24/26A06646/SG",
+          "data": "Thu, 24 Dec 2026 15:11:44 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06710/SG",
-          "data": "Wed, 23 Dec 2026 18:46:01 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/24/26A06647/SG",
+          "data": "Thu, 24 Dec 2026 15:11:44 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06735/SG",
-          "data": "Wed, 23 Dec 2026 18:46:01 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/24/26A06755/SG",
+          "data": "Thu, 24 Dec 2026 15:11:50 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "COMMISSIONE DI GARANZIA DEGLI STATUTI E PER LA TRASPARENZA E IL CONTROLLO DEI RENDICONTI DEI PARTITI POLITICI - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06658/SG",
-          "data": "Wed, 23 Dec 2026 18:46:01 GMT",
+          "titolo": "ISTITUTO NAZIONALE DI STATISTICA - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/24/26A06674/SG",
+          "data": "Thu, 24 Dec 2026 15:11:47 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "MINISTERO DELL'AMBIENTE E DELLA SICUREZZA ENERGETICA - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06645/SG",
-          "data": "Wed, 23 Dec 2026 18:45:58 GMT",
+          "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/24/26A06675/SG",
+          "data": "Thu, 24 Dec 2026 15:11:48 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "MINISTERO DELL'AMBIENTE E DELLA SICUREZZA ENERGETICA - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06657/SG",
-          "data": "Wed, 23 Dec 2026 18:46:00 GMT",
+          "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/24/26A06676/SG",
+          "data": "Thu, 24 Dec 2026 15:11:48 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06655/SG",
-          "data": "Wed, 23 Dec 2026 18:46:00 GMT",
+          "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/24/26A06677/SG",
+          "data": "Thu, 24 Dec 2026 15:11:48 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "PRESIDENZA DEL CONSIGLIO DEI MINISTRI - DIPARTIMENTO DELLE POLITICHE CONTRO LA DROGA E LE ALTRE DIPENDENZE - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06656/SG",
-          "data": "Wed, 23 Dec 2026 18:46:00 GMT",
+          "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/24/26A06678/SG",
+          "data": "Thu, 24 Dec 2026 15:11:48 GMT",
+          "descrizione": "",
+          "penale": false
+        },
+        {
+          "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/24/26A06679/SG",
+          "data": "Thu, 24 Dec 2026 15:11:49 GMT",
+          "descrizione": "",
+          "penale": false
+        },
+        {
+          "titolo": "",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/24/26A06754/SG",
+          "data": "Thu, 24 Dec 2026 15:11:49 GMT",
           "descrizione": "",
           "penale": false
         }
@@ -162,7 +155,7 @@
       "url": "https://www.gazzettaufficiale.it/rss/S1",
       "filtroPenale": false,
       "ok": true,
-      "controllatoIl": "2026-12-24T12:27:46.480Z",
+      "controllatoIl": "2026-12-24T21:59:14.936Z",
       "voci": [
         {
           "titolo": "n. 218 SENTENZA 4 novembre - 17 dicembre 2026",
