@@ -1,192 +1,255 @@
 {
-  "aggiornatoIl": "2026-12-29T13:31:52.501Z",
+  "aggiornatoIl": "2026-12-29T22:42:59.592Z",
   "feed": {
     "gu-sg": {
       "nome": "Gazzetta Ufficiale – Serie generale",
       "url": "https://www.gazzettaufficiale.it/rss/SG",
       "filtroPenale": true,
       "ok": true,
-      "controllatoIl": "2026-12-29T13:31:52.501Z",
+      "controllatoIl": "2026-12-29T22:42:59.592Z",
       "voci": [
         {
-          "titolo": "LEGGE 28 dicembre 2026, n.236",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26G00258/SG",
-          "data": "Mon, 28 Dec 2026 18:51:53 GMT",
+          "titolo": "LEGGE 28 dicembre 2026, n.238",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26G00259/SG",
+          "data": "Tue, 29 Dec 2026 19:25:02 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI 13 novembre 2026, n.237",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26G00254/SG",
-          "data": "Mon, 28 Dec 2026 18:51:52 GMT",
+          "titolo": "LEGGE 29 dicembre 2026, n.239",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26G00255/SG",
+          "data": "Tue, 29 Dec 2026 19:24:59 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 18 dicembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06713/SG",
-          "data": "Mon, 28 Dec 2026 18:51:49 GMT",
+          "titolo": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA 6 novembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06718/SG",
+          "data": "Tue, 29 Dec 2026 19:24:57 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "MINISTERO DELLA DIFESA - DECRETO 12 ottobre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06712/SG",
-          "data": "Mon, 28 Dec 2026 18:51:49 GMT",
+          "titolo": "MINISTERO DELL'AMBIENTE E DELLA SICUREZZA ENERGETICA - DECRETO 18 dicembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06700/SG",
+          "data": "Tue, 29 Dec 2026 19:24:55 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "MINISTERO DELLA SALUTE - DECRETO 16 dicembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06695/SG",
-          "data": "Mon, 28 Dec 2026 18:51:48 GMT",
+          "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 29 ottobre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06681/SG",
+          "data": "Tue, 29 Dec 2026 19:24:52 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "MINISTERO DELLA SALUTE - DECRETO 16 dicembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06696/SG",
-          "data": "Mon, 28 Dec 2026 18:51:48 GMT",
+          "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 30 ottobre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06682/SG",
+          "data": "Tue, 29 Dec 2026 19:24:52 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 22 dicembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06737/SG",
-          "data": "Mon, 28 Dec 2026 18:51:51 GMT",
+          "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 30 ottobre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06683/SG",
+          "data": "Tue, 29 Dec 2026 19:24:52 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 22 dicembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06738/SG",
-          "data": "Mon, 28 Dec 2026 18:51:51 GMT",
+          "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 9 novembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06684/SG",
+          "data": "Tue, 29 Dec 2026 19:24:53 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 22 dicembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06739/SG",
-          "data": "Mon, 28 Dec 2026 18:51:52 GMT",
+          "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 9 novembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06685/SG",
+          "data": "Tue, 29 Dec 2026 19:24:53 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "AUTORITA' GARANTE PER L'INFANZIA E L'ADOLESCENZA - DECRETO 26 novembre 2026",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06694/SG",
-          "data": "Mon, 28 Dec 2026 18:51:48 GMT",
+          "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 26 novembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06686/SG",
+          "data": "Tue, 29 Dec 2026 19:24:54 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "TESTO COORDINATO DEL DECRETO-LEGGE 6 novembre 2026, n.200",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06805/SG",
-          "data": "Mon, 28 Dec 2026 18:51:52 GMT",
+          "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 27 novembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06687/SG",
+          "data": "Tue, 29 Dec 2026 19:24:54 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06648/SG",
-          "data": "Mon, 28 Dec 2026 18:51:46 GMT",
+          "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 17 dicembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06701/SG",
+          "data": "Tue, 29 Dec 2026 19:24:56 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06649/SG",
-          "data": "Mon, 28 Dec 2026 18:51:47 GMT",
+          "titolo": "COMITATO INTERMINISTERIALE PER LA PROGRAMMAZIONE ECONOMICA E LO SVILUPPO SOSTENIBILE - DELIBERA 6 ottobre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06741/SG",
+          "data": "Tue, 29 Dec 2026 19:24:58 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06650/SG",
-          "data": "Mon, 28 Dec 2026 18:51:47 GMT",
+          "titolo": "GARANTE PER LA PROTEZIONE DEI DATI PERSONALI - DELIBERA 13 novembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06688/SG",
+          "data": "Tue, 29 Dec 2026 19:24:54 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06668/SG",
-          "data": "Mon, 28 Dec 2026 18:51:47 GMT",
+          "titolo": "GARANTE PER LA PROTEZIONE DEI DATI PERSONALI - DELIBERA 21 dicembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06742/SG",
+          "data": "Tue, 29 Dec 2026 19:24:58 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06669/SG",
-          "data": "Mon, 28 Dec 2026 18:51:47 GMT",
-          "descrizione": "",
-          "penale": false
-        },
-        {
-          "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06670/SG",
-          "data": "Mon, 28 Dec 2026 18:51:47 GMT",
+          "titolo": "TESTO COORDINATO DEL DECRETO-LEGGE 13 novembre 2026, n.207",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06807/SG",
+          "data": "Tue, 29 Dec 2026 19:24:59 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06697/SG",
-          "data": "Mon, 28 Dec 2026 18:51:49 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06689/SG",
+          "data": "Tue, 29 Dec 2026 19:24:55 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06698/SG",
-          "data": "Mon, 28 Dec 2026 18:51:49 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06690/SG",
+          "data": "Tue, 29 Dec 2026 19:24:55 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06699/SG",
-          "data": "Mon, 28 Dec 2026 18:51:49 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06691/SG",
+          "data": "Tue, 29 Dec 2026 19:24:55 GMT",
           "descrizione": "",
           "penale": false
         },
         {
           "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06740/SG",
-          "data": "Mon, 28 Dec 2026 18:51:52 GMT",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06692/SG",
+          "data": "Tue, 29 Dec 2026 19:24:55 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06717/SG",
-          "data": "Mon, 28 Dec 2026 18:51:50 GMT",
+          "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06743/SG",
+          "data": "Tue, 29 Dec 2026 19:24:59 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "MINISTERO DELLA CULTURA - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06716/SG",
-          "data": "Mon, 28 Dec 2026 18:51:50 GMT",
+          "titolo": "BANCA D'ITALIA - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06726/SG",
+          "data": "Tue, 29 Dec 2026 19:24:58 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06714/SG",
-          "data": "Mon, 28 Dec 2026 18:51:50 GMT",
+          "titolo": "CAMERA DI COMMERCIO, INDUSTRIA, ARTIGIANATO E AGRICOLTURA DELLA MAREMMA E DEL TIRRENO - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06722/SG",
+          "data": "Tue, 29 Dec 2026 19:24:57 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06715/SG",
-          "data": "Mon, 28 Dec 2026 18:51:50 GMT",
+          "titolo": "CAMERA DI COMMERCIO, INDUSTRIA, ARTIGIANATO E AGRICOLTURA DI BOLOGNA - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06721/SG",
+          "data": "Tue, 29 Dec 2026 19:24:57 GMT",
           "descrizione": "",
           "penale": false
         },
         {
-          "titolo": "PRESIDENZA DEL CONSIGLIO DEI MINISTRI - COMUNICATO",
-          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06680/SG",
-          "data": "Mon, 28 Dec 2026 18:51:48 GMT",
+          "titolo": "CASSA DEPOSITI E PRESTITI S.P.A. - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06756/SG",
+          "data": "Tue, 29 Dec 2026 19:24:59 GMT",
+          "descrizione": "",
+          "penale": false
+        },
+        {
+          "titolo": "MINISTERO DELL'AMBIENTE E DELLA SICUREZZA ENERGETICA - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06702/SG",
+          "data": "Tue, 29 Dec 2026 19:24:56 GMT",
+          "descrizione": "",
+          "penale": false
+        },
+        {
+          "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06719/SG",
+          "data": "Tue, 29 Dec 2026 19:24:57 GMT",
+          "descrizione": "",
+          "penale": false
+        },
+        {
+          "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06720/SG",
+          "data": "Tue, 29 Dec 2026 19:24:57 GMT",
+          "descrizione": "",
+          "penale": false
+        },
+        {
+          "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06723/SG",
+          "data": "Tue, 29 Dec 2026 19:24:58 GMT",
+          "descrizione": "",
+          "penale": false
+        },
+        {
+          "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06724/SG",
+          "data": "Tue, 29 Dec 2026 19:24:58 GMT",
+          "descrizione": "",
+          "penale": false
+        },
+        {
+          "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06725/SG",
+          "data": "Tue, 29 Dec 2026 19:24:58 GMT",
+          "descrizione": "",
+          "penale": false
+        },
+        {
+          "titolo": "BANCA D'ITALIA - PROVVEDIMENTO 14 dicembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06630/SG",
+          "data": "Tue, 29 Dec 2026 19:24:50 GMT",
+          "descrizione": "",
+          "penale": false
+        },
+        {
+          "titolo": "BANCA D'ITALIA - PROVVEDIMENTO 14 dicembre 2026",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06631/SG",
+          "data": "Tue, 29 Dec 2026 19:24:51 GMT",
+          "descrizione": "",
+          "penale": false
+        },
+        {
+          "titolo": "BANCA D'ITALIA - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06632/SG",
+          "data": "Tue, 29 Dec 2026 19:24:51 GMT",
+          "descrizione": "",
+          "penale": false
+        },
+        {
+          "titolo": "BANCA D'ITALIA - COMUNICATO",
+          "link": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06633/SG",
+          "data": "Tue, 29 Dec 2026 19:24:51 GMT",
           "descrizione": "",
           "penale": false
         }
@@ -196,7 +259,8 @@
       "nome": "Gazzetta Ufficiale – 1ª Serie speciale (Corte costituzionale)",
       "url": "https://www.gazzettaufficiale.it/rss/S1",
       "filtroPenale": false,
-      "ok": true,
+      "ok": false,
+      "errore": "Formato del feed non riconosciuto (né RSS né Atom)",
       "controllatoIl": "2026-12-29T13:31:52.501Z",
       "voci": [
         {
