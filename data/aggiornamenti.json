@@ -1,12 +1,12 @@
 {
-  "aggiornatoIl": "2026-12-29T22:42:59.592Z",
+  "aggiornatoIl": "2026-12-30T12:50:11.469Z",
   "feed": {
     "gu-sg": {
       "nome": "Gazzetta Ufficiale – Serie generale",
       "url": "https://www.gazzettaufficiale.it/rss/SG",
       "filtroPenale": true,
       "ok": true,
-      "controllatoIl": "2026-12-29T22:42:59.592Z",
+      "controllatoIl": "2026-12-30T12:50:11.469Z",
       "voci": [
         {
           "titolo": "LEGGE 28 dicembre 2026, n.238",
@@ -259,9 +259,8 @@
       "nome": "Gazzetta Ufficiale – 1ª Serie speciale (Corte costituzionale)",
       "url": "https://www.gazzettaufficiale.it/rss/S1",
       "filtroPenale": false,
-      "ok": false,
-      "errore": "Formato del feed non riconosciuto (né RSS né Atom)",
-      "controllatoIl": "2026-12-29T13:31:52.501Z",
+      "ok": true,
+      "controllatoIl": "2026-12-30T12:50:11.469Z",
       "voci": [
         {
           "titolo": "n. 218 SENTENZA 4 novembre - 17 dicembre 2026",
